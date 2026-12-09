@@ -1,71 +1,92 @@
 # Valhalla — Auditoría de Calidad y Seguridad de Software
 
-Landing page responsiva desarrollada para **Valhalla**, firma especializada en auditoría de código, seguridad aplicativa y aseguramiento de calidad (QA) para pymes y startups latinoamericanas.
-
-🌐 **Despliegue en GitHub Pages:** [Ver sitio en vivo](https://maecabrera007-afk.github.io/Valhalla-landing-Miguel-Angel-Echavarria-Cabrera/).
-
----
-
-## 🛠️ Stack Tecnológico y Restricciones
-
-El proyecto cumple con una arquitectura ligera, accesible y libre de dependencias de compilación:
-
-* **HTML5 Semántico:** Estructura basada en etiquetas nativas (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<figure>`, `<details>`, `<summary>`,  `<footer>`) 
-  
-* **CSS3 Vanilla (`css/styles.css`):** Maquetación construida con Custom Properties (`:root`), Flexbox, CSS Grid y enfoque **Mobile-First**.
-* **Cero JavaScript Propio:** Todas las interacciones de interfaz se resolvieron de forma nativa mediante HTML5 y CSS3.
+* **Autor:** Miguel Ángel Echavarría Cabrera
+* **Clan:** Turing
+* **Cohorte:** Cohorte 8 (Grupo Tarde)
 
 ---
 
-## 🎨 Sistema de Diseño
+## 🔗 Enlaces del Proyecto
 
-### Paleta de Colores
-
-| Token | Valor Hex | Uso principal |
-| :--- | :--- | :--- |
-| `--color-bg` | `#0D121C` | Fondo principal de la página |
-| `--color-surface` | `#1C2333` | Tarjetas, campos de formulario y menú móvil |
-| `--color-footer` | `#1E293B` | Fondo del pie de página |
-| `--color-accent` | `#D6F98A` | Color de acento, botones primarios e íconos destacados |
-| `--color-text` | `#FFFFFF` | Tipografía principal |
-| `--color-muted` | `#8A93A6` | Textos secundarios y descripciones |
-| `--color-on-accent` | `#0D121C` | Texto sobre fondos en color acento |
-| `--color-error` | `#FF6B6B` | Borde de validación en correos inválidos |
-
-### Tipografía y Breakpoints
-
-* **Tipografía:** `Inter` (`400`, `500`, `600`, `700`) cargada desde Google Fonts.
-* **Radios de borde:** `24px` para tarjetas e imágenes (`--radius-card`) y `999px` para botones, etiquetas e inputs tipo píldora (`--radius-pill`).
-* **Breakpoints (Mobile-First):**
-  * Base: `320px+` (móviles en vertical).
-  * `480px+`: unificación en píldora de los formularios de suscripción.
-  * `768px+`: navegación horizontal y grillas de dos columnas.
-  * `1024px+`: escala tipográfica y distribución completa de escritorio.
+* **Repositorio en GitHub:** https://github.com/maecabrera007-afk/Valhalla-landing-Miguel-Angel-Echavarria-Cabrera
+* **Sitio publicado (GitHub Pages):** https://maecabrera007-afk.github.io/Valhalla-landing-Miguel-Angel-Echavarria-Cabrera/
 
 ---
 
-## ⚙️ Decisiones Técnicas Sin JavaScript
+## 📸 Evidencias Visuales y Validación
 
-1. **Menú móvil desplegable:** Implementado mediante un `<input type="checkbox" id="menu-toggle">` oculto vinculado a su `<label>` y controlado con el selector `:checked ~ .main-nav`.
-2. **Validación nativa de formularios:** Los formularios del Hero y del Boletín utilizan `type="email"`, `required` y la pseudoclase `:not(:placeholder-shown):invalid` para mostrar retroalimentación visual únicamente cuando el usuario ingresa un formato de correo incorrecto.
-3. **Acordeón de Preguntas Frecuentes (`#faq`):** Construido con las etiquetas nativas `<details>` y `<summary>`, animando el indicador `+` con CSS al detectar el atributo `[open]`.
-4. **Carrusel de Testimonios (`#testimonials`):** Contenedor horizontal con `scroll-snap-type: x mandatory`, desplazamiento suave (`scroll-behavior: smooth`) y navegación directa mediante anclas (`#testimonial-1`, `#testimonial-2`, `#testimonial-3`).
-5. **Accesibilidad por teclado:** Todos los enlaces, botones, campos y elementos desplegables cuentan con estados `:focus-visible` de alto contraste en color `#D6F98A`.
+### Vista Móvil (375 px)
+![Vista móvil de Valhalla a 375 px](assets/images/preview-mobile-375.png)
+
+### Vista Escritorio (1440 px)
+![Vista escritorio de Valhalla a 1440 px](assets/images/preview-desktop-1440.png)
+
+### Validación HTML5 (W3C Markup Validation Service)
+![Resultado del validador W3C](assets/images/w3c-validation.png)
 
 ---
 
-## 📁 Estructura del Repositorio
+## 🧠 Decisiones Técnicas
+
+1. **Uso de etiquetas semánticas nativas (`<details>`, `<summary>`, `<article>`, `<aside>`):**
+   Para la sección de Preguntas Frecuentes (`#faq`) elegí las etiquetas nativas `<details>` y `<summary>` en lugar de `<div>` genéricos porque permiten abrir y cerrar cada respuesta con soporte nativo de teclado y lectores de pantalla sin escribir JavaScript. Asimismo, separé el bloque del boletín en un `<aside>`, cada testimonio y plan en un `<article>`, y la estructura principal en `<header>`, `<nav>`, `<main>` y `<footer>` para mejorar la accesibilidad y superar la validación del W3C sin advertencias.
+
+2. **Criterio entre CSS Grid y Flexbox por sección:**
+   Utilicé **CSS Grid** en secciones que requieren columnas estructuradas y proporciones definidas en escritorio, como Nosotros (`#about`), Cómo funciona (`#services`), Preguntas frecuentes + Boletín (`#faq`) y la grilla de precios (`#pricing`). En cambio, apliqué **Flexbox** en componentes lineales de una sola dimensión, como la barra de navegación, los formularios tipo píldora (donde el campo de correo y el botón se alinean en fila desde `480px`), la pista horizontal del carrusel de testimonios y el pie de página.
+
+3. **Menú móvil desplegable sin JavaScript (`:checked`):**
+   Para resolver la navegación responsiva en pantallas menores a `768px` cumpliendo la restricción de cero JavaScript propio, implementé un `<input type="checkbox" id="menu-toggle">` oculto visualmente junto a un `<label for="menu-toggle">` con el ícono de menú (`☰`). En CSS, la regla `.menu-checkbox:checked ~ .main-nav` cambia la visualización de `display: none` a `display: block` al pulsar el botón, y a partir de `768px` se oculta el botón y se muestra la barra horizontal completa.
+
+---
+
+## ✨ Plus Realizados
+
+* **Plus A — Sección de Precios (`#pricing`) con framework CSS:**
+  * **Framework elegido:** **Tailwind CSS v3 (`3.4.17`)** cargado mediante CDN oficial.
+  * **Por qué lo elegí:** Permite construir rápidamente la distribución responsiva de tres tarjetas (`grid-cols-1 md:grid-cols-3`), estados `hover` y `focus-visible`, y bordes destacados para el plan más popular sin instalar dependencias con `npm` ni generar archivos de compilación. Además, configuré `corePlugins: { preflight: false }` dentro de `tailwind.config` para evitar que el reset automático de Tailwind sobrescribiera los estilos base definidos en `css/styles.css`.
+
+---
+
+## 🤖 Declaración de Uso de IA
+
+* **¿Se utilizó IA?:** Sí.
+* **¿En qué se utilizó?:** Como herramienta de apoyo puntual para revisar la jerarquía semántica del HTML5, depurar selectores CSS sin JavaScript (píldora de formulario con `:has()` e `:invalid`, carrusel con `scroll-snap` y menú con `:checked`) y estructurar la documentación técnica.
+* **¿Dónde está documentado?:** El detalle de las consultas realizadas, respuestas obtenidas y ajustes aplicados manualmente se encuentra registrado en el archivo [`PROMPTS.md`](./PROMPTS.md).
+
+---
+
+## 🧩 Retos Encontrados y Soluciones
+
+1. **Unificar el campo de correo y el botón dentro de una sola píldora con validación visual:**
+   * *Reto:* En la referencia visual, el input y el botón de suscripción forman un único contenedor redondeado (`999px`), pero en pantallas móviles muy estrechas debían apilarse sin desbordarse y mostrar borde rojo (`#FF6B6B`) solo cuando el usuario escribiera un correo inválido.
+   * *Solución:* En móvil (`< 480px`) dejé el input y el botón apilados como píldoras independientes; a partir de `480px` convertí el `<form>` en el contenedor con borde y fondo (`rgba(28, 35, 51, 0.65)`), eliminé el borde individual del `<input>` y utilicé `:focus-within` y `:has(.pill-input:not(:placeholder-shown):invalid)` para iluminar todo el contenedor según el estado de validación.
+
+2. **Carrusel de testimonios navegable sin JavaScript:**
+   * *Reto:* La referencia mostraba controles para desplazarse entre tarjetas de testimonios, pero no estaba permitido usar eventos `click` ni librerías externas en JavaScript.
+   * *Solución:* Configuré el contenedor de tarjetas con `display: flex`, `overflow-x: auto`, `scroll-snap-type: x mandatory` y `scroll-behavior: smooth`, vinculando tres botones circulares mediante enlaces ancla (`#testimonial-1`, `#testimonial-2`, `#testimonial-3`) que desplazan suavemente cada tarjeta al inicio del contenedor.
+
+3. **Evitar conflictos de estilos al integrar Tailwind CSS v3 en `#pricing`:**
+   * *Reto:* Al agregar el script del CDN de Tailwind v3, su hoja de reinicio (`preflight`) alteraba márgenes, tamaños de encabezados y estilos de botones del resto de la landing construida con CSS vanilla.
+   * *Solución:* Desactivé `preflight` en la configuración en línea (`corePlugins: { preflight: false }`) y registré los tokens oficiales de Valhalla (`bg`, `surface`, `accent`, `muted`, `onAccent`) dentro de `theme.extend` para mantener coherencia visual entre ambas partes.
+
+---
+
+## 📁 Estructura del Proyecto
 
 ```text
 valhalla-landing-miguel-echavarria/
-├── index.html                  # Documento principal con HTML5 semántico
+├── index.html
 ├── css/
-│   └── styles.css              # Hoja de estilos vanilla (tokens, layout y responsive)
+│   └── styles.css
 ├── assets/
-│   └── images/                 # Recursos gráficos optimizados en local
+│   └── images/
 │       ├── about-team.jpg
 │       ├── avatar-amelia.jpg
 │       ├── avatar-jacobo.jpg
-│       └── avatar-mariana.jpg
-├── README.md                   # Documentación técnica del proyecto
-└── PROMPTS.md                  # Bitácora de consultas y uso de IA
+│       ├── avatar-mariana.jpg
+│       ├── preview-mobile-375.png
+│       ├── preview-desktop-1440.png
+│       └── w3c-validation.png
+├── README.md
+└── PROMPTS.md
+```

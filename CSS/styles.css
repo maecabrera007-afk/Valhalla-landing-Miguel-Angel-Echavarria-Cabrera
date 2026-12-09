@@ -523,3 +523,147 @@ summary:focus-visible {
 .testimonial-card--featured .testimonial-quote {
   color: var(--color-on-accent);
 }
+
+/* ==========================================================================
+   9. PIE DE PÁGINA 
+   ========================================================================== */
+.site-footer {
+  background-color: var(--color-footer);
+  margin-top: 48px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-top: 28px;
+  padding-bottom: 28px;
+  text-align: center;
+}
+
+.footer-copy {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  font-size: 0.85rem;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--color-accent);
+}
+
+.footer-top-link {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   10. MEDIA QUERIES 
+   ========================================================================== */
+
+/* Celulares grandes en horizontal (480px+) */
+@media (min-width: 480px) {
+  .pill-form {
+    flex-direction: row;
+    align-items: center;
+    background-color: rgba(28, 35, 51, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-pill);
+    padding: 5px 5px 5px 20px;
+    gap: 8px;
+  }
+
+  .pill-form:focus-within {
+    border-color: var(--color-accent);
+  }
+
+  .pill-form:has(.pill-input:not(:placeholder-shown):invalid) {
+    border-color: var(--color-error);
+  }
+
+  .pill-input {
+    border: none;
+    background: transparent;
+    padding: 10px 4px;
+  }
+
+  .btn-primary {
+    flex-shrink: 0;
+  }
+}
+
+/* Tablets (768px+) */
+@media (min-width: 768px) {
+  .menu-button {
+    display: none;
+  }
+
+  .main-nav {
+    display: block;
+    width: auto;
+    margin-top: 0;
+    background-color: transparent;
+    padding: 0;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    gap: 28px;
+  }
+
+  .hero-title {
+    font-size: 2.75rem;
+  }
+
+  .hero-title-line {
+    display: block;
+  }
+
+  .about-grid,
+  .services-split {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 56px;
+  }
+
+  .faq-split {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 64px;
+  }
+
+  .testimonial-card {
+    min-width: calc(44% - 12px);
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+/* Escritorio / Laptops (1024px+) */
+@media (min-width: 1024px) {
+  .hero-title {
+    font-size: 3.35rem;
+  }
+
+  .section-title {
+    font-size: 2.25rem;
+  }
+
+  .testimonial-card {
+    min-width: calc(38% - 16px);
+  }
+}
