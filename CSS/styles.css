@@ -268,3 +268,72 @@ summary:focus-visible {
 .btn-primary:hover {
   opacity: 0.9;
 }
+
+
+
+/* ==========================================================================
+   5. NOSOTROS (#about)
+   ========================================================================== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+}
+
+/* ==========================================================================
+   6. CÓMO FUNCIONA / SERVICIOS 
+   ========================================================================== */
+.services-ambient {
+  background: radial-gradient(circle at 88% 85%, rgba(214, 249, 138, 0.12) 0%, rgba(13, 18, 28, 0) 45%);
+}
+
+.services-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.service-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.service-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.service-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.service-text {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
