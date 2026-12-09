@@ -11,40 +11,42 @@
         <link rel="stylesheet" href="CSS/styles.css">
     </head>
 <body>
-    <div class="skip-link">
-        <a href="#main-content">Saltar al contenido principal</a>
-<header>
-    <a href="#home">Valhalla</a>
+    <div class="top-ambient">
+    <header class="site - header">
+    <div class="container header-inner">
+    <a href="#home" class="brand-logo">Valhalla</a>
 
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="#home">Inicio</a></li>
-        <li><a href="#about">Nosotros</a></li>
-        <li><a href="#services">Servicios</a></li>
-        <li><a href="#faq">Preguntas</a></li>
-        <li><a href="#testimonials">Testimonios</a></li>
+    <nav aria-label="Navegación principal" class="main-nav">
+      <ul class="nav-list">
+        <li><a href="#home"  class="nav-link">Inicio</a></li>
+        <li><a href="#about" class="nav-link">Nosotros</a></li>
+        <li><a href="#services" class="nav-link">Servicios</a></li>
+        <li><a href="#faq" class="nav-link">Preguntas</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonios</a></li>
       </ul>
     </nav>
-
+    </div>
 </header>
 <main>
-<section id="home">
-      <h1>
+<section id="home" class="hero-section">
+    <div class="container hero-inner">
+      <h1 class="hero-title">
         <span>Soluciones inteligentes para hacer crecer</span> tu negocio en línea
       </h1>
-      <p>
+      <p class="hero-description">
         Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.
       </p>
 
-      <form action="#home">
-        <label for="hero-email">Correo electrónico</label>
+      <form action="#home" class="hero-form pill-form">
+        <label for="hero-email" class="sr-only">Correo electrónico</label>
         <input
           id="hero-email"
           name="email"
           type="email"
           placeholder="ejemplo@empresa.com"
-          required >
-        <button type="submit">Suscribirme</button>
+          required
+          class="pill-input" >
+        <button type="submit" class="btn-primary">Suscribirme</button>
       </form>
 
 </section>
