@@ -16,13 +16,12 @@
 ## 📸 Evidencias Visuales y Validación
 
 ### Vista Móvil (375 px)
-![Vista móvil de Valhalla a 375 px](assets/images/preview-mobile-375.png)
-
+![Vista móvil de Valhalla a 375 px](/assets/Screen%20Shot%202026-12-09%20at%2017.46.08.png)
 ### Vista Escritorio (1440 px)
-![Vista escritorio de Valhalla a 1440 px](assets/images/preview-desktop-1440.png)
+![Vista escritorio de Valhalla a 1440 px](/assets/Screen%20Shot%202026-12-09%20at%2017.46.35.png)
 
 ### Validación HTML5 (W3C Markup Validation Service)
-![Resultado del validador W3C](assets/images/w3c-validation.png)
+![Resultado del validador W3C](/assets/Screenshot%20From%202026-12-09%2017-51-04.png)
 
 ---
 
@@ -39,19 +38,12 @@
 
 ---
 
-## ✨ Plus Realizados
-
-* **Plus A — Sección de Precios (`#pricing`) con framework CSS:**
-  * **Framework elegido:** **Tailwind CSS v3 (`3.4.17`)** cargado mediante CDN oficial.
-  * **Por qué lo elegí:** Permite construir rápidamente la distribución responsiva de tres tarjetas (`grid-cols-1 md:grid-cols-3`), estados `hover` y `focus-visible`, y bordes destacados para el plan más popular sin instalar dependencias con `npm` ni generar archivos de compilación. Además, configuré `corePlugins: { preflight: false }` dentro de `tailwind.config` para evitar que el reset automático de Tailwind sobrescribiera los estilos base definidos en `css/styles.css`.
-
----
 
 ## 🤖 Declaración de Uso de IA
 
 * **¿Se utilizó IA?:** Sí.
 * **¿En qué se utilizó?:** Como herramienta de apoyo puntual para revisar la jerarquía semántica del HTML5, depurar selectores CSS sin JavaScript (píldora de formulario con `:has()` e `:invalid`, carrusel con `scroll-snap` y menú con `:checked`) y estructurar la documentación técnica.
-* **¿Dónde está documentado?:** El detalle de las consultas realizadas, respuestas obtenidas y ajustes aplicados manualmente se encuentra registrado en el archivo [`PROMPTS.md`](./PROMPTS.md).
+* **¿Dónde está documentado?:** El detalle de las consultas realizadas, respuestas obtenidas y ajustes aplicados manualmente se encuentra registrado en el archivo [`PROMPTS.md`](/PROMPTS.md).
 
 ---
 
@@ -64,10 +56,6 @@
 2. **Carrusel de testimonios navegable sin JavaScript:**
    * *Reto:* La referencia mostraba controles para desplazarse entre tarjetas de testimonios, pero no estaba permitido usar eventos `click` ni librerías externas en JavaScript.
    * *Solución:* Configuré el contenedor de tarjetas con `display: flex`, `overflow-x: auto`, `scroll-snap-type: x mandatory` y `scroll-behavior: smooth`, vinculando tres botones circulares mediante enlaces ancla (`#testimonial-1`, `#testimonial-2`, `#testimonial-3`) que desplazan suavemente cada tarjeta al inicio del contenedor.
-
-3. **Evitar conflictos de estilos al integrar Tailwind CSS v3 en `#pricing`:**
-   * *Reto:* Al agregar el script del CDN de Tailwind v3, su hoja de reinicio (`preflight`) alteraba márgenes, tamaños de encabezados y estilos de botones del resto de la landing construida con CSS vanilla.
-   * *Solución:* Desactivé `preflight` en la configuración en línea (`corePlugins: { preflight: false }`) y registré los tokens oficiales de Valhalla (`bg`, `surface`, `accent`, `muted`, `onAccent`) dentro de `theme.extend` para mantener coherencia visual entre ambas partes.
 
 ---
 
