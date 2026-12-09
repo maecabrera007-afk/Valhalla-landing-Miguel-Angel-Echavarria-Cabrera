@@ -15,7 +15,8 @@
     <header class="site - header">
     <div class="container header-inner">
     <a href="#home" class="brand-logo">Valhalla</a>
-
+<input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Alternar menú de navegación">
+        <label for="menu-toggle" class="menu-button" aria-label="Abrir menú de navegación">☰</label>
     <nav aria-label="Navegación principal" class="main-nav">
       <ul class="nav-list">
         <li><a href="#home"  class="nav-link">Inicio</a></li>
@@ -50,22 +51,26 @@
       </form>
 
 </section>
-<section id="about">
-      <div>
-        <span>Nosotros</span>
-        <h2>El mejor lugar para auditar tu software</h2>
-        <p>
+<section id="about" class="section-block">
+    <div class="container about-grid">
+      <div class="about-content">
+        <span class="badge-pill">Nosotros</span>
+        <h2 class="section-title">El mejor lugar para auditar tu software</h2>
+        <p class="section-text">
           Acompañamos a pymes latinoamericanas a detectar vulnerabilidades y mejorar la calidad de su código antes de salir a producción, con diagnósticos claros y accionables.
         </p>
-        <a href="#services">Conocer más →</a>
+        <a href="#services" class="btn-primary">Conocer más →</a>
       </div>
 
       <figure>
         <img
           src="/assets/img/Screenshot From 2026-12-09 15-31-18.png"
-          alt="Desarrollador auditando código en estaciones de trabajo de Valhalla" >
-      </figure>
-</section>
+          alt="Desarrollador auditando código en estaciones de trabajo de Valhalla" 
+          class="about-image">
+        
+        </figure>
+    </div>  
+    </section>
 
 <section id="services">
       <div>
