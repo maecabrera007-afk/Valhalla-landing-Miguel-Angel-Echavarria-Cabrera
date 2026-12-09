@@ -124,45 +124,50 @@
         </ul>
       </div>
     </section>
-<section id="faq">
-      <div>
-        <h2>Preguntas frecuentes</h2>
+<section id="faq" class="section-block">
+      <div class="container faq-split">
+        <div class="faq-column">
+          <h2 class="faq-heading">Preguntas frecuentes</h2>
 
-        <details>
-          <summary>¿Cómo me registro en el servicio?</summary>
-          <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
-        </details>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-question">¿Cómo me registro en el servicio?</summary>
+              <p class="faq-answer">Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+            </details>
 
-        <details>
-          <summary>¿Qué debo preparar antes de empezar?</summary>
-          <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
-        </details>
+            <details class="faq-item">
+              <summary class="faq-question">¿Qué debo preparar antes de empezar?</summary>
+              <p class="faq-answer">Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+            </details>
 
-        <details>
-          <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-          <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
-        </details>
+            <details class="faq-item">
+              <summary class="faq-question">¿Mi empresa necesita un equipo técnico propio?</summary>
+              <p class="faq-answer">No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+            </details>
+          </div>
+        </div>
+
+        <aside class="newsletter-aside" aria-label="Suscripción al boletín">
+          <h2 class="section-title">¿Cómo podemos ayudarte?</h2>
+          <p class="section-text">
+            Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
+          </p>
+
+          <form action="#faq" class="pill-form newsletter-form">
+            <label for="newsletter-email" class="sr-only">Correo electrónico para el boletín</label>
+            <input
+              id="newsletter-email"
+              name="newsletter-email"
+              type="email"
+              class="pill-input"
+              placeholder="ejemplo@empresa.com"
+              required
+            >
+            <button type="submit" class="btn-primary">Suscribirme</button>
+          </form>
+        </aside>
       </div>
-
-      <aside aria-label="Suscripción al boletín">
-        <h2>¿Cómo podemos ayudarte?</h2>
-        <p>
-          Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
-        </p>
-
-        <form action="#faq">
-          <label for="newsletter-email">Correo electrónico para el boletín</label>
-          <input
-            id="newsletter-email"
-            name="newsletter-email"
-            type="email"
-            placeholder="ejemplo@empresa.com"
-            required
-          >
-          <button type="submit">Suscribirme</button>
-        </form>
-      </aside>
-</section>
+    </section>
 
 <section id="testimonials">
       <header>

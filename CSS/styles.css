@@ -337,3 +337,74 @@ summary:focus-visible {
   color: var(--color-muted);
   font-size: 0.9rem;
 }
+
+/* ==========================================================================
+   7. PREGUNTAS FRECUENTES 
+   ========================================================================== */
+.faq-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.faq-heading {
+  font-size: 1.25rem;
+  color: var(--color-muted);
+  margin-bottom: 20px;
+}
+
+.faq-list {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px 0;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question::after {
+  content: "+";
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  font-weight: 700;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-question::after {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  margin-top: 14px;
+  padding-right: 32px;
+}
+
+.newsletter-form {
+  margin: 0;
+}
